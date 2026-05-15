@@ -1,0 +1,15 @@
+pystray
+Pillow
+customtkinter
+psutil
+fastapi
+uvicorn
+python-dotenv
+cerebras-cloud-sdk
+requests
+groq
+google-search-results
+psycopg2-binary
+numpy
+scipy
+supabase

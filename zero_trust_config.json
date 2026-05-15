@@ -1,0 +1,39 @@
+{
+  "policies": [
+    {
+      "id": "ZT-001",
+      "name": "No untrusted process external connections",
+      "description": "Processes not in SAFE_PROCESSES should not connect to external IPs",
+      "severity": "high",
+      "check": "untrusted_process_external_connection"
+    },
+    {
+      "id": "ZT-002",
+      "name": "No suspicious port usage",
+      "description": "No connections on ports known for malware/backdoors",
+      "severity": "critical",
+      "check": "suspicious_port_active"
+    },
+    {
+      "id": "ZT-003",
+      "name": "Baseline deviation threshold",
+      "description": "Anomaly score should not exceed 70 for more than 2 consecutive samples",
+      "severity": "medium",
+      "check": "sustained_anomaly"
+    },
+    {
+      "id": "ZT-004",
+      "name": "External connection limit",
+      "description": "No more than 20 simultaneous external connections",
+      "severity": "medium",
+      "check": "external_connection_limit"
+    },
+    {
+      "id": "ZT-005",
+      "name": "High abuse score IP block",
+      "description": "Block connections to IPs with AbuseIPDB score > 75",
+      "severity": "critical",
+      "check": "high_abuse_ip"
+    }
+  ]
+}

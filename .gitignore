@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.spec
+agent_debug.log
+alerts.log
+baseline.json
+node_modules/

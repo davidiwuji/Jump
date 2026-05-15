@@ -1,0 +1,20 @@
+'wmic' is not recognized as an internal or external command,
+operable program or batch file.
+INFO:     Started server process [19932]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+
+     _____                 _____                     _ 
+    |__  /___ _ __ ___    / ____|                   | |
+       / / _ \ '__/ _ \  | |  __ _   _  __ _ _ __ __| |
+      / /  __/ | | (_) | | | |_ | | | |/ _` | '__/ _` |
+     / /_| __| |  \___/  | |__| | |_| | (_| | | | (_| |
+    |____|\___|_|         \_____|\__,_|\__,_|_|  \__,_|
+                                                       
+    Intrusion Detection System (Stage 3)
+    
+[*] Loaded 120 baseline samples. Ready.
+[*] Loaded 5 Zero Trust policies
+INFO:     127.0.0.1:59568 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59568 - "GET /favicon.ico HTTP/1.1" 404 Not Found
